@@ -79,4 +79,4 @@ Ver [docs/APP.md](docs/APP.md): Capacitor para iOS y Android, con GPS en segundo
 
 ## Autor
 
-Creado por [José David Martínez Valencia](https://www.linkedin.com/in/jos%C3%A9-david-mart%C3%ADnez-valencia-b4b777276/), estudiante de Ingeniería Administrativa en la EIA y fundador de Martini Studio.
+Creado por José David Martínez Valencia, estudiante de Ingeniería Administrativa en la EIA y fundador de Martini Studio.
